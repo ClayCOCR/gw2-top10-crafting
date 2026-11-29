@@ -1,0 +1,6 @@
+# robots.txt para GW2 TOP Crafting
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://gw2topcrafting.com/sitemap.xml
