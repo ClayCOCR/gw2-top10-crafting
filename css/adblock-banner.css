@@ -1,0 +1,179 @@
+/* ===== GW2 TOP Crafting - AdBlock Banner ===== */
+/* Paleta: slate (fondos) + amber (acentos dorados) */
+
+/* Contenedor principal del banner (pantalla completa) */
+.gw2tc-adblock-banner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: gw2tcFade .3s ease;
+}
+
+/* Fondo oscuro semitransparente detrás del banner */
+.gw2tc-adblock-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.78);
+    backdrop-filter: blur(4px);
+}
+
+/* Caja blanca/azul del contenido del banner */
+.gw2tc-adblock-content {
+    position: relative;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-left: 4px solid #f59e0b;
+    border-radius: 0.75rem;
+    padding: 2rem;
+    max-width: 560px;
+    width: 92%;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    animation: gw2tcUp .4s ease;
+}
+
+/* Estado oculto (cuando el usuario cierra el banner) */
+.gw2tc-adblock-banner--hidden {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+/* Círculo dorado del ícono de advertencia */
+.gw2tc-adblock-icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background: rgba(251, 191, 36, 0.15);
+    border: 1px solid #f59e0b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fbbf24;
+}
+
+.gw2tc-adblock-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+/* Título del banner (texto dorado) */
+.gw2tc-adblock-title {
+    color: #fbbf24;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 0 0 0.75rem;
+    line-height: 1.3;
+}
+
+/* Mensaje del banner (texto blanco) */
+.gw2tc-adblock-message {
+    color: #e2e8f0;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0 0 1.5rem;
+}
+
+.gw2tc-adblock-message strong {
+    color: #fbbf24;
+}
+
+/* Contenedor de botones */
+.gw2tc-adblock-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilo base de todos los botones */
+.gw2tc-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1.25rem;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+    font-family: inherit;
+}
+
+/* Botón de Patreon (dorado) */
+.gw2tc-btn-patreon {
+    background: #f59e0b;
+    color: #0f172a;
+}
+
+.gw2tc-btn-patreon:hover {
+    background: #fbbf24;
+    transform: translateY(-2px);
+}
+
+/* Botón de Ayuda (transparente con borde dorado) */
+.gw2tc-btn-help {
+    background: rgba(251, 191, 36, 0.12);
+    color: #fbbf24;
+    border: 1px solid rgba(251, 191, 36, 0.45);
+}
+
+.gw2tc-btn-help:hover {
+    background: rgba(251, 191, 36, 0.22);
+}
+
+/* Botón de Cerrar (gris, pequeño, redondo) */
+.gw2tc-btn-close {
+    background: rgba(148, 163, 184, 0.15);
+    color: #94a3b8;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border-radius: 50%;
+    justify-content: center;
+}
+
+.gw2tc-btn-close:hover {
+    background: rgba(148, 163, 184, 0.3);
+    color: #fff;
+}
+
+/* Animaciones de entrada */
+@keyframes gw2tcFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes gw2tcUp {
+    from { opacity: 0; transform: translateY(24px) scale(0.96); }
+    to { opacity: 1; transform: none; }
+}
+
+/* Versión móvil (pantallas pequeñas) */
+@media (max-width: 600px) {
+    .gw2tc-adblock-actions {
+        flex-direction: column;
+    }
+    .gw2tc-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    .gw2tc-btn-close {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+    }
+}
