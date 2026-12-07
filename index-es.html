@@ -1105,17 +1105,18 @@
             }
         }
         document.addEventListener('DOMContentLoaded', () => {
-            // Detecta si el archivo actual es la versión en español
-            const isSpanishFile = window.location.pathname.includes('index-es.html');
-    
-            // Si el usuario tiene un idioma guardado, úsalo. Si no, usa el idioma nativo del archivo.
-            const savedLang = localStorage.getItem('preferred-language');
-            const defaultLang = isSpanishFile ? 'es' : 'en';
-            const initialLang = savedLang || defaultLang;
-    
-            setLanguage(initialLang);
-            switchTab('runes');
-            updateAllData();
+        // Detecta si el archivo actual es la versión en español
+           const isSpanishFile = window.location.pathname.includes('index-es.html');
+  
+           // Siempre usa el idioma del archivo, ignorando localStorage
+           const initialLang = isSpanishFile ? 'es' : 'en';
+  
+           // Guarda el idioma correcto
+           localStorage.setItem('preferred-language', initialLang);
+  
+           setLanguage(initialLang);
+           switchTab('runes');
+           updateAllData();
         });
     </script>
 </body>
