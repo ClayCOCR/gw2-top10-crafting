@@ -1,6 +1,32 @@
 # robots.txt para GW2 TOP Crafting
+# Última actualización: 2026-12-11
+
 User-agent: *
 Allow: /
+
+# Bloquear acceso a archivos internos
+Disallow: /js/
+Disallow: /css/
+Disallow: /assets/
+Disallow: /*.csv$
+
+# Permitir rastreo de todas las páginas públicas
+Allow: /index.html
+Allow: /index-es.html
+Allow: /changelog.html
+Allow: /changelog-es.html
+Allow: /about.html
+Allow: /about-es.html
+Allow: /contact.html
+Allow: /contact-es.html
+Allow: /cookies.html
+Allow: /cookies-es.html
+Allow: /data.html
+Allow: /data-es.html
+Allow: /privacy.html
+Allow: /privacy-es.html
+Allow: /terms.html
+Allow: /terms-es.html
 
 # Sitemap
 Sitemap: https://gw2topcrafting.com/sitemap.xml
