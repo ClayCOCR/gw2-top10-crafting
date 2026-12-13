@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ============================================ -->
+  <!-- HOME / PÁGINA PRINCIPAL                      -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://gw2topcrafting.com/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/"/>
+  </url>
+
+  <url>
+    <loc>https://gw2topcrafting.com/index-es.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/"/>
+  </url>
+
+  <!-- ============================================ -->
+  <!-- CHANGELOG                                    -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://gw2topcrafting.com/changelog.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/changelog-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/changelog.html"/>
+  </url>
+
+  <url>
+    <loc>https://gw2topcrafting.com/changelog-es.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/changelog.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/changelog-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/changelog.html"/>
+  </url>
+
+  <!-- ============================================ -->
+  <!-- CONTACTO                                     -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://gw2topcrafting.com/contact.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/contact-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/contact.html"/>
+  </url>
+
+  <url>
+    <loc>https://gw2topcrafting.com/contact-es.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/contact-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/contact.html"/>
+  </url>
+
+  <!-- ============================================ -->
+  <!-- PRIVACIDAD                                   -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://gw2topcrafting.com/privacy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/privacy-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/privacy.html"/>
+  </url>
+
+  <url>
+    <loc>https://gw2topcrafting.com/privacy-es.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/privacy-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/privacy.html"/>
+  </url>
+
+  <!-- ============================================ -->
+  <!-- TÉRMINOS DE SERVICIO                         -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://gw2topcrafting.com/terms.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/terms-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/terms.html"/>
+  </url>
+
+  <url>
+    <loc>https://gw2topcrafting.com/terms-es.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/terms-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/terms.html"/>
+  </url>
+
+  <!-- ============================================ -->
+  <!-- GESTIÓN DE DATOS                             -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://gw2topcrafting.com/data.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/data-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/data.html"/>
+  </url>
+
+  <url>
+    <loc>https://gw2topcrafting.com/data-es.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/data-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/data.html"/>
+  </url>
+
+  <!-- ============================================ -->
+  <!-- COOKIES                                      -->
+  <!-- ============================================ -->
+  <url>
+    <loc>https://gw2topcrafting.com/cookies.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/cookies-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/cookies.html"/>
+  </url>
+
+  <url>
+    <loc>https://gw2topcrafting.com/cookies-es.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gw2topcrafting.com/cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gw2topcrafting.com/cookies-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gw2topcrafting.com/cookies.html"/>
+  </url>
+
+</urlset>
